@@ -1,5 +1,7 @@
 👋 Hey, I'm Prasun Jha!
+
 Aspiring Software Developer | Technology Enthusiast | Lifelong Learner
+
 Welcome to my GitHub profile!
 
 I'm a student with a strong interest in technology, programming and innovation. I enjoy exploring how software works, experimenting with new technologies and turning ideas into practical projects.
